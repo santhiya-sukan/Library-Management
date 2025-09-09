@@ -1,0 +1,69 @@
+/* styles/home.css */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.home-container {
+  width: 100vw;
+  min-height: 100vh;
+  background: url('/images/image8.webp') center center / cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header remains same */
+.overlay-header {
+  width: 100%;
+  background: rgba(24, 201, 208, 0.95);
+  text-align: center;
+  padding: 40px 0;
+  z-index: 2;
+}
+
+/* Typography inside header */
+.overlay-header .ant-typography {
+  color: #ffffff;
+  font-size: 50px;
+  font-weight: bold;
+  margin: 0;
+  font-family: 'Georgia', serif;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* 🔽 This is the form container you want to move down */
+.home-card {
+  width: 90%;
+  max-width: 1000px;
+  padding: 30px;
+  background-color: rgba(237, 241, 241, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  z-index: 3;
+  text-align: center;
+  transform: translateY(50px);
+  opacity: 0;
+  animation: fadeSlideIn 0.8s ease-out forwards;
+}
+
+/* Animation keyframes */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(50px);
+  }
+}
+
+

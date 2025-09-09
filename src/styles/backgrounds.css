@@ -1,0 +1,27 @@
+/* styles/backgrounds.css */
+
+.admin-bg {
+  min-height: 100vh;
+  background: url('/images/admin-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  padding: 40px 20px;
+}
+
+.student-bg {
+  min-height: 100vh;
+  background: url('/images/student-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  padding: 40px 20px;
+}
+
+.faculty-bg {
+  min-height: 100vh;
+  background: url('/images/faculty-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  padding: 40px 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

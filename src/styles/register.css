@@ -1,0 +1,73 @@
+/* Container and card styles remain unchanged */
+.register-container {
+  width: 100vw;
+  height: 100vh;
+  background: url('/images/image8.webp') center center / cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.overlay-header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 188, 212, 0.95);
+  text-align: center;
+  padding: 30px 0;
+  z-index: 2;
+}
+
+.overlay-header .ant-typography {
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.register-card {
+  width: 90%;
+  max-width: 500px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  z-index: 3;
+  margin-top: 50px;
+  height: 85%;
+}
+
+/* ------------------- */
+/* Dark Table Borders  */
+/* ------------------- */
+
+.dark-table-borders .ant-table-wrapper {
+  border: 1px solid #000;
+}
+
+.dark-table-borders .ant-table-container {
+  border-left: 1px solid #000;
+  border-right: 1px solid #000;
+}
+
+.dark-table-borders .ant-table-thead > tr > th,
+.dark-table-borders .ant-table-tbody > tr > td {
+  border: 1px solid #000 !important;
+}
+
+.dark-table-borders .ant-table-cell {
+  border-collapse: separate;
+}
+
+.dark-table-borders .ant-table-thead > tr > th {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+.dark-table-borders .ant-table-tbody > tr:last-child > td {
+  border-bottom: 1px solid #000;
+}
